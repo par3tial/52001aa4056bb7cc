@@ -1,0 +1,378 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00FFFFFF,&H7FFFFFFF,-1,0,0,0,100,110,0,0,3,0,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-8-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: Menu-9-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,9,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Location-boxed,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,3,1,0,8,0030,0030,0030,0
+Style: Location,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+Style: pink,Arial,24,&H14C088F5,&H008B3081,&H2D6328AC,&H20000000,0,0,0,0,100,100,1,0,1,1,0,9,0020,0020,0115,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.17,0:00:03.93,Default,TAMA,0000,0000,0000,,Annette.
+Dialogue: 0,0:00:03.93,0:00:05.83,Default,TAMA,0000,0000,0000,,I'm hungry.
+Dialogue: 0,0:00:05.44,0:00:07.15,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1\c&H1C100D&}m 0 0 l 85 0 85 115 0 115
+Dialogue: 0,0:00:05.44,0:00:07.15,Menu-8-words-white,SIGN,0000,0000,0000,,{\pos(66,26)}Tama (Temp)\N\NLv. 15\N Skills\NCat Punch\NCat Kick\NWildcat Strike
+Dialogue: 0,0:00:07.24,0:00:09.65,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1)\c&H1C100D&\pos(537,32)}m 0 0 l 70 0 70 115 0 115
+Dialogue: 0,0:00:07.24,0:00:09.65,Menu-8-words-white,SIGN,0000,0000,0000,,{\pos(572,38)}Annette\N\NLv. 19\N Skills\N Cure\N Detox\N Shield
+Dialogue: 0,0:00:07.35,0:00:08.92,Default,ANNETTE,0000,0000,0000,,Me, too.
+Dialogue: 0,0:00:09.88,0:00:12.01,Default,ANNETTE,0000,0000,0000,,Why don't we take a break?
+Dialogue: 0,0:00:13.11,0:00:15.08,Default,TAMA,0000,0000,0000,,Ugh, I'm beat.
+Dialogue: 0,0:00:18.12,0:00:20.59,Default,SENSEI,0000,0000,0000,,Is it time to eat?
+Dialogue: 0,0:00:20.71,0:00:22.29,Menu-8-words-white,SIGN,0000,0000,0000,,{\fs10\pos(208,139)}Sensei\N\NLv. 3\N Skills\N None\N Status\N Poisoned
+Dialogue: 0,0:00:22.72,0:00:25.39,Default,ANNETTE,0000,0000,0000,,Here, Sensei. Have some bread.
+Dialogue: 0,0:00:26.19,0:00:28.25,Default,SENSEI,0000,0000,0000,,Do you have any boiled tofu?
+Dialogue: 0,0:00:28.25,0:00:29.76,Default,ANNETTE,0000,0000,0000,,Boiled tofu?
+Dialogue: 0,0:00:32.64,0:00:36.82,Default,ANNETTE,0000,0000,0000,,Boiled tofu! Let's look \Nfor some in the next town.
+Dialogue: 0,0:00:36.82,0:00:38.57,Italics,TAMA/ID,0000,0000,0000,,Such an indomitable spirit...
+Dialogue: 0,0:02:00.93,0:02:04.43,Show Title,,0000,0000,0000,,{\fad(200,1)\clip(35,150,96,220)\t(22,2200,\clip(35,150,545,220))}No Longer Allowed               in Another World
+Dialogue: 0,0:02:04.43,0:02:05.73,Show Title,,0000,0000,0000,,[ No Longer Allowed               in Another World ]
+Dialogue: 0,0:02:05.73,0:02:08.98,Show Title,,0000,0000,0000,,[ No Longer Allowed               in {\c&H263CCF&}Another{\c&H000000&} World ]
+Dialogue: 0,0:02:09.96,0:02:12.95,Default,TAMA,0000,0000,0000,,How much farther to my place?
+Dialogue: 0,0:02:13.22,0:02:15.96,Default,ANNETTE,0000,0000,0000,,Your hometown is Grün, isn't it?
+Dialogue: 0,0:02:15.96,0:02:18.33,Default,ANNETTE,0000,0000,0000,,We should arrive within a few days.
+Dialogue: 0,0:02:18.33,0:02:23.15,Default,ANNETTE,0000,0000,0000,,But first, please allow us to \Nmake a stop at Zweiten Temple.
+Dialogue: 0,0:02:23.15,0:02:25.03,Default,TAMA,0000,0000,0000,,Sure, but why?
+Dialogue: 0,0:02:26.74,0:02:31.69,Default,ANNETTE,0000,0000,0000,,Normally, Other Worlders arrive at \None of four temples in our world
+Dialogue: 0,0:02:31.69,0:02:34.90,Default,ANNETTE,0000,0000,0000,,and depart for the Dark \NLord's castle from there.
+Dialogue: 0,0:02:34.90,0:02:40.09,Default,ANNETTE,0000,0000,0000,,However, Sensei's goal is not to defeat \Nthe Dark Lord, but to find "Sacchan."
+Dialogue: 0,0:02:40.09,0:02:45.30,Default,ANNETTE,0000,0000,0000,,So we must visit the four \Ntemples to gather information.
+Dialogue: 0,0:02:45.30,0:02:50.08,Default,TAMA,0000,0000,0000,,What? You mean if we're unlucky, we might \Nhave to travel all around the world?
+Dialogue: 0,0:02:50.08,0:02:51.01,Default,ANNETTE,0000,0000,0000,,Yes.
+Dialogue: 0,0:02:51.29,0:02:52.85,Default,ANNETTE,0000,0000,0000,,Is there a problem?
+Dialogue: 0,0:02:52.85,0:02:55.35,Default,TAMA,0000,0000,0000,,You're really crazy, you know that?
+Dialogue: 0,0:02:55.35,0:03:02.57,Default,ANNETTE,0000,0000,0000,,To be honest, I don't want \NSensei to fight the Dark Lord.
+Dialogue: 0,0:03:02.88,0:03:05.27,Default,ANNETTE,0000,0000,0000,,I don't want him to put himself in danger.
+Dialogue: 0,0:03:05.54,0:03:11.24,Default,ANNETTE,0000,0000,0000,,I'm not much of a guide \Nfor Other Worlders, am I?
+Dialogue: 0,0:03:11.51,0:03:13.31,Default,TAMA,0000,0000,0000,,Annette...
+Dialogue: 0,0:03:13.31,0:03:17.06,Default,TAMA,0000,0000,0000,,You must really love Sensei.
+Dialogue: 0,0:03:17.38,0:03:19.60,Default,ANNETTE,0000,0000,0000,,N-N-No!
+Dialogue: 0,0:03:21.27,0:03:27.56,Default,ANNETTE,0000,0000,0000,,Sensei showed me the light when \NI'd given up hope for my job.
+Dialogue: 0,0:03:27.92,0:03:32.20,Default,ANNETTE,0000,0000,0000,,This time, it's my turn to help him.
+Dialogue: 0,0:03:32.20,0:03:36.52,Default,TAMA,0000,0000,0000,,But what if this "Sacchan" is his lover?
+Dialogue: 0,0:03:37.77,0:03:41.64,Default,ANNETTE,0000,0000,0000,,I'm also going with him to verify that.
+Dialogue: 0,0:03:41.64,0:03:43.23,Italics,TAMA/ID,0000,0000,0000,,Such an indomitable spirit...
+Dialogue: 0,0:03:43.90,0:03:48.04,Default,TAMA,0000,0000,0000,,Fine. In that case, I'll go with you.
+Dialogue: 0,0:03:48.04,0:03:50.38,Default,TAMA,0000,0000,0000,,But only until we reach my hometown.
+Dialogue: 0,0:03:50.66,0:03:54.26,Default,ANNETTE,0000,0000,0000,,Uh, okay... Thank you.
+Dialogue: 0,0:03:54.26,0:03:56.24,Default,TAMA,0000,0000,0000,,You'd rather be alone with him?
+Dialogue: 0,0:03:56.77,0:04:00.11,Default,TAMA,0000,0000,0000,,More importantly, will you \Nbe allowed into the temple?
+Dialogue: 0,0:04:00.11,0:04:02.33,Default,TAMA,0000,0000,0000,,Didn't you ditch your \Nprevious job to come here?
+Dialogue: 0,0:04:02.71,0:04:04.29,Default,ANNETTE,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:04:04.76,0:04:08.51,Default,ANNETTE,0000,0000,0000,,The head priest of Zweiten Temple \Nis a dear friend of mine.
+Dialogue: 0,0:04:08.51,0:04:11.33,Default,ANNETTE,0000,0000,0000,,Besides, I didn't leave \Nmy post without notice.
+Dialogue: 0,0:04:11.33,0:04:14.47,Default,ANNETTE,0000,0000,0000,,I had my familiar deliver my resignation.
+Dialogue: 0,0:04:14.96,0:04:17.68,Default,TAMA,0000,0000,0000,,By "familiar," do you mean that thing?
+Dialogue: 0,0:04:17.99,0:04:22.15,Default,SENSEI,0000,0000,0000,,Ouch, ouch, ouch, ouch...
+Dialogue: 0,0:04:19.86,0:04:22.15,Default,ANNETTE,0000,0000,0000,,Yes, that thing!
+Dialogue: 0,0:04:22.52,0:04:26.07,Default,ANNETTE,0000,0000,0000,,Sheesh! Why are you always \Ncausing mischief?
+Dialogue: 0,0:04:26.74,0:04:30.79,Default,ANNETTE,0000,0000,0000,,What about my resignation? \NYou delivered my resignation, didn't you?
+Dialogue: 0,0:04:36.07,0:04:38.83,Default,ANNETTE,0000,0000,0000,,You didn't even perform \Nthat important task...
+Dialogue: 0,0:04:38.83,0:04:41.54,Default,ANNETTE,0000,0000,0000,,So why did you come back here?!
+Dialogue: 0,0:04:45.17,0:04:50.01,Default,SENSEI,0000,0000,0000,,You dutifully returned to your dear master.
+Dialogue: 0,0:04:50.71,0:04:53.98,Default,SENSEI,0000,0000,0000,,But your master is furious with you.
+Dialogue: 0,0:04:55.09,0:04:57.28,Default,SENSEI,0000,0000,0000,,I've got it.
+Dialogue: 0,0:04:57.82,0:04:59.99,Default,SENSEI,0000,0000,0000,,Your name is Melos.
+Dialogue: 0,0:05:02.09,0:05:04.42,Default,TAMA,0000,0000,0000,,Looks like he likes you, Sensei.
+Dialogue: 0,0:05:07.77,0:05:09.29,Default,SENSEI,0000,0000,0000,,What a bother.
+Dialogue: 0,0:05:09.87,0:05:12.33,Default,ANNETTE,0000,0000,0000,,I left my post without notice...
+Dialogue: 0,0:05:12.33,0:05:15.32,Default,ANNETTE,0000,0000,0000,,Gods, forgive me...
+Dialogue: 0,0:05:15.32,0:05:17.03,Default,TAMA,0000,0000,0000,,Hey, you! Quit fretting!
+Dialogue: 0,0:05:23.75,0:05:26.43,Default,SENSEI,0000,0000,0000,,Quiet, Melos.
+Dialogue: 0,0:05:26.92,0:05:29.17,Default,ANNETTE,0000,0000,0000,,Hey! Where are you going?
+Dialogue: 0,0:05:32.42,0:05:33.60,Default,TAMA,0000,0000,0000,,Wh-What was that?
+Dialogue: 0,0:05:44.87,0:05:48.38,Default,TAMA,0000,0000,0000,,A dragon... The world's most powerful monster...
+Dialogue: 0,0:05:48.38,0:05:50.49,Default,ANNETTE,0000,0000,0000,,What is it doing here?
+Dialogue: 0,0:05:58.40,0:06:00.34,Default,WALDELIA,0000,0000,0000,,Ryuka, stop.
+Dialogue: 0,0:06:10.67,0:06:12.09,Default,TAMA,0000,0000,0000,,Watch out!
+Dialogue: 0,0:06:17.64,0:06:21.86,Default,WALDELIA,0000,0000,0000,,Cohaden. Leisaidah, ahadulca.
+Dialogue: 0,0:06:32.77,0:06:34.90,Default,TAMA,0000,0000,0000,,Y-You're kidding, right?
+Dialogue: 0,0:06:34.90,0:06:37.25,Default,ANNETTE,0000,0000,0000,,She tamed the dragon.
+Dialogue: 0,0:06:37.25,0:06:39.82,Default,ANNETTE,0000,0000,0000,,Wh-Who are you?
+Dialogue: 0,0:06:41.23,0:06:43.70,Default,WALDELIA,0000,0000,0000,,There are many monsters in this area.
+Dialogue: 0,0:06:43.70,0:06:45.43,Default,WALDELIA,0000,0000,0000,,You should leave quickly.
+Dialogue: 0,0:06:46.10,0:06:48.93,Default,WALDELIA,0000,0000,0000,,It looks like you've already \Nsuffered casualties.
+Dialogue: 0,0:06:48.93,0:06:51.23,Default,ANNETTE,0000,0000,0000,,Oh... Actually, he's...
+Dialogue: 0,0:06:52.17,0:06:53.42,Default,SENSEI,0000,0000,0000,,Is it time to eat?
+Dialogue: 0,0:06:53.42,0:06:56.04,Default,TAMA,0000,0000,0000,,Sorry for scaring you.
+Dialogue: 0,0:06:56.04,0:06:58.43,Default,ANNETTE,0000,0000,0000,,He's a bit of an eccentric Other Worlder.
+Dialogue: 0,0:07:01.44,0:07:02.85,Default,WALDELIA,0000,0000,0000,,An Other Worlder?
+Dialogue: 0,0:07:06.51,0:07:07.97,Default,WALDELIA,0000,0000,0000,,I'll kill you.
+Dialogue: 0,0:07:08.57,0:07:11.87,Default,WALDELIA,0000,0000,0000,,I'll kill all Other Worlders.
+Dialogue: 0,0:07:14.80,0:07:17.59,Default,TAMA,0000,0000,0000,,Wh-What is this power?!
+Dialogue: 0,0:07:21.99,0:07:23.17,Default,TAMA,0000,0000,0000,,Crap!
+Dialogue: 0,0:07:23.17,0:07:25.01,Default,ANNETTE,0000,0000,0000,,Stout barrier of light...
+Dialogue: 0,0:07:26.21,0:07:27.76,Default,ANNETTE,0000,0000,0000,,Shield!
+Dialogue: 0,0:07:48.41,0:07:53.37,Default,TAMA,0000,0000,0000,,Y-You're kidding, right? \NHer magic is insanely powerful.
+Dialogue: 0,0:07:54.41,0:07:56.45,Default,ANNETTE,0000,0000,0000,,Can you stand, Tama?
+Dialogue: 0,0:07:58.74,0:08:02.12,Default,ANNETTE,0000,0000,0000,,We must protect Sensei, no matter what.
+Dialogue: 0,0:08:04.95,0:08:06.77,Default,TAMA,0000,0000,0000,,What is this?
+Dialogue: 0,0:08:06.77,0:08:09.04,Default,ANNETTE,0000,0000,0000,,I can't move...
+Dialogue: 0,0:08:14.11,0:08:16.71,Default,ANNETTE,0000,0000,0000,,C-Could it be...
+Dialogue: 0,0:08:17.45,0:08:19.69,Default,ANNETTE,0000,0000,0000,,That mark...
+Dialogue: 0,0:08:21.06,0:08:23.11,Default,ANNETTE,0000,0000,0000,,The Wrathful Dark Lord!
+Dialogue: 0,0:08:30.88,0:08:32.31,Default,SENSEI,0000,0000,0000,,Good grief.
+Dialogue: 0,0:08:33.14,0:08:35.78,Default,SENSEI,0000,0000,0000,,Enough of this dangerous behavior.
+Dialogue: 0,0:08:36.67,0:08:40.00,Default,SENSEI,0000,0000,0000,,Your business is with \NOther Worlders, is it not?
+Dialogue: 0,0:08:40.52,0:08:45.59,Default,SENSEI,0000,0000,0000,,Then these two have nothing to do with this.
+Dialogue: 0,0:08:47.04,0:08:49.67,Default,SENSEI,0000,0000,0000,,Get a good look.
+Dialogue: 0,0:08:50.58,0:08:54.39,Default,SENSEI,0000,0000,0000,,I am your opponent.
+Dialogue: 0,0:08:54.94,0:08:57.84,Default,SENSEI,0000,0000,0000,,Now do as you please.
+Dialogue: 0,0:08:58.85,0:09:02.40,Default,SENSEI,0000,0000,0000,,I'm ready to die anytime.
+Dialogue: 0,0:09:01.50,0:09:03.28,Default,ANNETTE,0000,0000,0000,,Sensei, no!
+Dialogue: 0,0:09:03.28,0:09:04.26,Default,WALDELIA,0000,0000,0000,,I see.
+Dialogue: 0,0:09:04.78,0:09:05.93,Default,WALDELIA,0000,0000,0000,,In that case...
+Dialogue: 0,0:09:06.30,0:09:07.22,Default,WALDELIA,0000,0000,0000,,Die.
+Dialogue: 0,0:09:21.05,0:09:23.59,Default,WALDELIA,0000,0000,0000,,My name is Waldelia.
+Dialogue: 0,0:09:24.40,0:09:28.03,Default,WALDELIA,0000,0000,0000,,Rest in peace, Other Worlder.
+Dialogue: 0,0:09:33.07,0:09:34.59,Default,ANNETTE,0000,0000,0000,,No...
+Dialogue: 0,0:09:39.60,0:09:41.43,Default,SENSEI,0000,0000,0000,,You stabbed me.
+Dialogue: 0,0:09:43.35,0:09:45.10,Default,SENSEI,0000,0000,0000,,I can tell.
+Dialogue: 0,0:09:45.52,0:09:48.80,Default,SENSEI,0000,0000,0000,,You possess a powerful hatred.
+Dialogue: 0,0:09:50.30,0:09:55.02,Default,SENSEI,0000,0000,0000,,I once wanted to stab someone, too.
+Dialogue: 0,0:09:55.51,0:10:01.24,Default,SENSEI,0000,0000,0000,,I went as far as sending \Nthem a threatening letter.
+Dialogue: 0,0:10:02.74,0:10:04.96,Default,WALDELIA,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:10:05.80,0:10:11.42,Default,SENSEI,0000,0000,0000,,At that time, I had lost my \Nmind to intense hatred.
+Dialogue: 0,0:10:12.40,0:10:15.17,Default,SENSEI,0000,0000,0000,,Isn't that what's happening to you now?
+Dialogue: 0,0:10:16.29,0:10:21.22,Default,SENSEI,0000,0000,0000,,After all, your eyes look sad.
+Dialogue: 0,0:10:22.09,0:10:27.57,Default,SENSEI,0000,0000,0000,,Will you tell me why, miss?
+Dialogue: 0,0:10:28.89,0:10:29.79,Default,WALDELIA,0000,0000,0000,,Ryuka!
+Dialogue: 0,0:10:39.70,0:10:40.88,Italics,WALDELIA/ID,0000,0000,0000,,What was that?
+Dialogue: 0,0:10:46.15,0:10:49.17,Italics,WALDELIA/ID,0000,0000,0000,,Who is that man?
+Dialogue: 0,0:10:54.34,0:10:58.23,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:10:54.85,0:10:58.23,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}I'm Ready to \NDie Anytime
+Dialogue: 0,0:10:58.23,0:10:59.06,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}I'm Ready to \NDie Anytime
+Dialogue: 0,0:10:58.23,0:10:59.10,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:10:59.06,0:10:59.10,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 287 187 l 331 199 331 214 348 222 362 208 367 196 484 201 416 244 289 246)}I'm Ready to \NDie Anytime
+Dialogue: 0,0:10:59.10,0:10:59.14,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:10:59.10,0:10:59.14,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}I'm Ready to \NDie Anytime
+Dialogue: 0,0:10:59.15,0:10:59.19,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:10:59.19,0:10:59.27,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:10:59.27,0:10:59.31,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:11:01.97,0:11:04.18,Location,SIGN,0000,0000,0000,,{\fad(700,1)\pos(499,50)\b1\fs11\c&H50D4BA&}Donnerstag Region
+Dialogue: 0,0:11:04.22,0:11:05.64,Location,SIGN,0000,0000,0000,,{\fad(700,1)\b1\fs11\c&H50D4BA&\pos(136,50)}Zweiten Temple
+Dialogue: 0,0:11:15.62,0:11:16.91,Default,YSHA,0000,0000,0000,,Is that you, Annette?
+Dialogue: 0,0:11:17.79,0:11:18.91,Default,YSHA,0000,0000,0000,,Annette!
+Dialogue: 0,0:11:19.54,0:11:21.75,Default,YSHA,0000,0000,0000,,Hang in there, Annette!
+Dialogue: 0,0:11:22.22,0:11:26.36,Default,ANNETTE,0000,0000,0000,,Don't worry about me. Help him.
+Dialogue: 0,0:11:31.02,0:11:33.21,Default,YSHA,0000,0000,0000,,Bring every healing potion we have!
+Dialogue: 0,0:11:33.21,0:11:35.17,Default,YSHA,0000,0000,0000,,Summon every priest present!
+Dialogue: 0,0:11:44.63,0:11:47.42,Default,SHOPKEEPER,0000,0000,0000,,You've got a good eye, sir.
+Dialogue: 0,0:11:47.42,0:11:49.11,Default,SHOPKEEPER,0000,0000,0000,,That's a bottle of poison.
+Dialogue: 0,0:11:49.11,0:11:53.20,Default,SHOPKEEPER,0000,0000,0000,,Throw it at a monster, and it'll \Ninstantly be afflicted with a powerful—
+Dialogue: 0,0:11:53.78,0:11:58.29,Default,TAMA,0000,0000,0000,,Hey! Why would you do that after \Nyou just made a miraculous recovery?!
+Dialogue: 0,0:11:59.07,0:12:02.78,Default,SENSEI,0000,0000,0000,,I recovered so much, I felt unwell.
+Dialogue: 0,0:12:04.25,0:12:06.37,Default,TAMA,0000,0000,0000,,Stop drinking that!
+Dialogue: 0,0:12:06.37,0:12:09.22,Default,YSHA,0000,0000,0000,,H-He seems to have made \Na complete recovery.
+Dialogue: 0,0:12:09.22,0:12:11.44,Default,ANNETTE,0000,0000,0000,,Yes, thanks to you.
+Dialogue: 0,0:12:11.86,0:12:14.94,Default,ANNETTE,0000,0000,0000,,Thank you so much for your help, Ysha.
+Dialogue: 0,0:12:14.94,0:12:17.26,Default,ANNETTE,0000,0000,0000,,I swear I'll repay you somehow.
+Dialogue: 0,0:12:17.26,0:12:18.50,Default,YSHA,0000,0000,0000,,Of course you will.
+Dialogue: 0,0:12:18.82,0:12:23.76,Default,ANNETTE,0000,0000,0000,,Oh, right. Ysha, do you know an \NOther Worlder named Sacchan?
+Dialogue: 0,0:12:23.76,0:12:27.52,Default,YSHA,0000,0000,0000,,No, never heard of her. \NShe hasn't been to our temple.
+Dialogue: 0,0:12:27.52,0:12:30.89,Default,ANNETTE,0000,0000,0000,,I see. Where could she be?
+Dialogue: 0,0:12:30.89,0:12:32.89,Default,YSHA,0000,0000,0000,,More importantly, Annette...
+Dialogue: 0,0:12:33.50,0:12:36.90,Default,YSHA,0000,0000,0000,,Why are you traveling with an Other Worlder?
+Dialogue: 0,0:12:36.90,0:12:38.02,Default,ANNETTE,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:38.02,0:12:41.79,Default,YSHA,0000,0000,0000,,I was shocked when I heard you \Nhad quit your job without notice,
+Dialogue: 0,0:12:41.79,0:12:44.20,Default,YSHA,0000,0000,0000,,but I was also relieved.
+Dialogue: 0,0:12:44.64,0:12:49.61,Default,YSHA,0000,0000,0000,,I had a feeling you were \Ntoo pure for this job.
+Dialogue: 0,0:12:49.99,0:12:50.83,Default,YSHA,0000,0000,0000,,However!
+Dialogue: 0,0:12:51.19,0:12:54.12,Default,YSHA,0000,0000,0000,,Now you're traveling with an \NOther Worlder of all things?
+Dialogue: 0,0:12:54.12,0:12:55.29,Default,ANNETTE,0000,0000,0000,,Ysha...
+Dialogue: 0,0:12:55.58,0:13:01.22,Default,YSHA,0000,0000,0000,,You know there's no such thing as \Na decent Other Worlder, Annette.
+Dialogue: 0,0:13:01.22,0:13:02.95,Default,ANNETTE,0000,0000,0000,,W-Well...
+Dialogue: 0,0:13:02.95,0:13:08.23,Default,YSHA,0000,0000,0000,,They're given divine powers known \Nas Gifts to defeat the Dark Lord,
+Dialogue: 0,0:13:08.23,0:13:11.94,Default,YSHA,0000,0000,0000,,yet they all call them \N"overpowered skills" and use them
+Dialogue: 0,0:13:11.94,0:13:13.65,Default,YSHA,0000,0000,0000,,for their own self-interest—
+Dialogue: 0,0:13:12.85,0:13:13.65,Default,KOTARO,0000,0000,0000,,What's this?
+Dialogue: 0,0:13:14.13,0:13:17.03,Default,KOTARO,0000,0000,0000,,Are you two elf ladies fighting?
+Dialogue: 0,0:13:17.43,0:13:19.73,Default,KOTARO,0000,0000,0000,,Wipe those scowls off your faces
+Dialogue: 0,0:13:20.32,0:13:23.86,Default,KOTARO,0000,0000,0000,,and have some fun with \NKotaro the Other Worlder.
+Dialogue: 0,0:13:24.31,0:13:28.04,Default,YSHA,0000,0000,0000,,In any case, stop traveling \Nwith him, Annette.
+Dialogue: 0,0:13:28.04,0:13:29.48,Default,ANNETTE,0000,0000,0000,,B-But, Ysha...
+Dialogue: 0,0:13:29.75,0:13:33.20,Default,KOTARO,0000,0000,0000,,My overpowered skill is "Mass Production"!
+Dialogue: 0,0:13:33.20,0:13:35.83,Generic,SIGN,0000,0000,0000,,{\bord1.5\c&H482311&\1a&H00&\move(320,140,320,330)}Infinitely Multiplying Currency
+Dialogue: 1,0:13:33.55,0:13:37.71,Default,KOTARO,0000,0000,0000,,I can produce an unlimited amount \Nof this world's currency!
+Dialogue: 0,0:13:37.71,0:13:40.05,Default,KOTARO,0000,0000,0000,,See? Isn't it dazzling?
+Dialogue: 0,0:13:40.05,0:13:43.42,Default,KOTARO,0000,0000,0000,,Kotaro will buy you whatever you want.
+Dialogue: 0,0:13:44.05,0:13:45.70,Default,YSHA,0000,0000,0000,,We're having a conversation here!
+Dialogue: 0,0:13:44.87,0:13:47.06,Default,KOTARO,0000,0000,0000,,My eyes! M-M-My eyes!
+Dialogue: 0,0:13:47.06,0:13:49.54,Default,KOTARO,0000,0000,0000,,You'll pay for this, ladies!
+Dialogue: 0,0:13:49.54,0:13:52.52,Default,YSHA,0000,0000,0000,,See? They're all like that.
+Dialogue: 0,0:13:52.52,0:13:56.56,Default,ANNETTE,0000,0000,0000,,B-But, Ysha, Sensei is not like \Nthe other Other Worlders.
+Dialogue: 0,0:13:56.56,0:13:58.16,Default,YSHA,0000,0000,0000,,No, he is.
+Dialogue: 0,0:13:58.16,0:13:59.68,Default,YSHA,0000,0000,0000,,I can tell just by looking at his face.
+Dialogue: 0,0:14:00.14,0:14:02.15,Default,YSHA,0000,0000,0000,,That's the face of a destructive person.
+Dialogue: 0,0:14:02.40,0:14:05.77,Default,YSHA,0000,0000,0000,,He'll ruin you if you stay with him.
+Dialogue: 0,0:14:06.44,0:14:10.82,Default,ANNETTE,0000,0000,0000,,If not for Sensei, I wouldn't be who I am now.
+Dialogue: 0,0:14:10.82,0:14:14.54,Default,ANNETTE,0000,0000,0000,,Sensei changed my fate.
+Dialogue: 0,0:14:14.54,0:14:16.55,Default,SENSEI,0000,0000,0000,,Annette-kun, Annette-kun.
+Dialogue: 0,0:14:18.31,0:14:20.63,Default,SENSEI,0000,0000,0000,,There's this drug I'd like to buy.
+Dialogue: 0,0:14:20.63,0:14:23.78,Default,ANNETTE,0000,0000,0000,,And he's not destructive at all.
+Dialogue: 0,0:14:23.88,0:14:28.09,pink,SIGN,0000,0000,0000,,{\pos(631,17)\clip(m 229 8 l 633 13 636 79 403 51 388 31 389 16 370 12 319 66 221 64)}Giving           Money Without Looking
+Dialogue: 0,0:14:24.58,0:14:28.10,Default,YSHA,0000,0000,0000,,No, he's already ruined you...
+Dialogue: 0,0:14:29.86,0:14:30.90,Default,YSHA,0000,0000,0000,,So?
+Dialogue: 0,0:14:31.55,0:14:34.50,Default,YSHA,0000,0000,0000,,What Gift does that Other Worlder possess?
+Dialogue: 0,0:14:34.90,0:14:38.37,Default,YSHA,0000,0000,0000,,Well, your party was easily defeated.
+Dialogue: 0,0:14:38.37,0:14:40.47,Default,YSHA,0000,0000,0000,,His ability must not be very impressive.
+Dialogue: 0,0:14:40.78,0:14:43.35,Default,ANNETTE,0000,0000,0000,,Sensei doesn't have an ability.
+Dialogue: 0,0:14:43.35,0:14:45.37,Default,YSHA,0000,0000,0000,,What? He doesn't have a Gift?
+Dialogue: 0,0:14:45.80,0:14:53.63,Default,ANNETTE,0000,0000,0000,,Despite that, he risked his own life against \Nthe Wrathful Dark Lord to protect us.
+Dialogue: 0,0:14:54.13,0:14:55.44,Default,YSHA,0000,0000,0000,,Hold on.
+Dialogue: 0,0:14:55.44,0:14:58.41,Default,YSHA,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:14:58.86,0:15:03.62,Default,YSHA,0000,0000,0000,,The Wrathful Dark Lord was destroyed by \Nanother Other Worlder seven days ago.
+Dialogue: 0,0:15:04.26,0:15:05.51,Default,ANNETTE,0000,0000,0000,,What?
+Dialogue: 0,0:15:14.77,0:15:16.25,Default,TUXEDO,0000,0000,0000,,Calm down.
+Dialogue: 0,0:15:16.76,0:15:20.24,Default,TUXEDO,0000,0000,0000,,No matter how much you bark, \Nyour master won't return.
+Dialogue: 0,0:15:21.11,0:15:24.18,Default,TUXEDO,0000,0000,0000,,We've already dealt with them.
+Dialogue: 0,0:15:26.58,0:15:27.78,Default,WALDELIA,0000,0000,0000,,Father...
+Dialogue: 0,0:15:32.34,0:15:33.83,Default,TAMA,0000,0000,0000,,What?!
+Dialogue: 0,0:15:33.83,0:15:36.41,Default,TAMA,0000,0000,0000,,The Wrathful Dark Lord was destroyed?!
+Dialogue: 0,0:15:36.65,0:15:40.76,Default,ANNETTE,0000,0000,0000,,Ysha received a message from \Nchurch headquarters yesterday.
+Dialogue: 0,0:15:40.76,0:15:44.13,Default,ANNETTE,0000,0000,0000,,The Dark Lord was defeated by \Nan Other Worlder seven days ago.
+Dialogue: 0,0:15:44.42,0:15:48.57,Default,ANNETTE,0000,0000,0000,,Tama, peace has finally come to Zauberberg!
+Dialogue: 0,0:15:48.57,0:15:51.66,Default,TAMA,0000,0000,0000,,All right! Thank you, Other Worlder!
+Dialogue: 0,0:15:52.78,0:15:54.15,Default,TAMA,0000,0000,0000,,Wait a minute.
+Dialogue: 0,0:15:54.87,0:15:58.46,Default,TAMA,0000,0000,0000,,If that's true, then who was that?
+Dialogue: 0,0:15:58.46,0:16:00.40,Default,ANNETTE,0000,0000,0000,,That is the question, indeed...
+Dialogue: 0,0:16:00.40,0:16:04.74,Default,TAMA,0000,0000,0000,,And didn't Sensei show up seven days ago?
+Dialogue: 0,0:16:04.74,0:16:09.21,Default,ANNETTE,0000,0000,0000,,Yes, I'll never forget it. \NThat day changed my life.
+Dialogue: 0,0:16:09.21,0:16:10.87,Default,TAMA,0000,0000,0000,,That's not what I meant.
+Dialogue: 0,0:16:10.87,0:16:15.44,Default,TAMA,0000,0000,0000,,If that's true, then why did \NSensei come to this world?
+Dialogue: 0,0:16:15.44,0:16:18.45,Default,TAMA,0000,0000,0000,,If this world no longer has a Dark Lord...
+Dialogue: 0,0:16:27.67,0:16:28.96,Default,SENSEI,0000,0000,0000,,Perhaps I'll die.
+Dialogue: 0,0:16:30.39,0:16:36.45,Default,SENSEI,0000,0000,0000,,"Here lies a man who spent his life \Ntearing up pages of his slips of the pen."
+Dialogue: 0,0:16:36.84,0:16:39.84,Default,SENSEI,0000,0000,0000,,Engrave that on my tombstone.
+Dialogue: 0,0:16:39.84,0:16:41.82,Default,TAMA,0000,0000,0000,,What happened to you?
+Dialogue: 0,0:16:44.26,0:16:47.66,Default,SENSEI,0000,0000,0000,,I simply thought I'd try \Nwriting about the events
+Dialogue: 0,0:16:47.66,0:16:50.90,Default,SENSEI,0000,0000,0000,,that have occurred since \NI came to this world.
+Dialogue: 0,0:16:51.56,0:16:57.62,Default,SENSEI,0000,0000,0000,,But I'm struggling to write, \Nand now I'm despairing over that.
+Dialogue: 0,0:16:57.99,0:17:00.97,Default,ANNETTE,0000,0000,0000,,Oh! You're recording our travels, Sensei?
+Dialogue: 0,0:17:00.97,0:17:04.59,Default,ANNETTE,0000,0000,0000,,How did you describe our meeting?
+Dialogue: 0,0:17:05.14,0:17:08.12,Default,SENSEI,0000,0000,0000,,I didn't write anything about you.
+Dialogue: 0,0:17:10.13,0:17:11.74,Default,ANNETTE,0000,0000,0000,,Nothing?
+Dialogue: 0,0:17:11.74,0:17:13.32,Default,SENSEI,0000,0000,0000,,I wonder why.
+Dialogue: 0,0:17:13.32,0:17:19.30,Default,SENSEI,0000,0000,0000,,When I met Waldelia-kun, \NI felt a strange surge of creativity.
+Dialogue: 0,0:17:20.00,0:17:26.65,Default,SENSEI,0000,0000,0000,,I pray something else that excites\Nmy sensitivities will occur.
+Dialogue: 0,0:17:27.47,0:17:30.02,Default,TAMA,0000,0000,0000,,I'm not doing anything dangerous again.
+Dialogue: 0,0:17:30.39,0:17:33.15,Default,ANNETTE,0000,0000,0000,,Then why don't we go out \Non the town to relax?
+Dialogue: 0,0:17:33.53,0:17:38.28,Default,ANNETTE,0000,0000,0000,,Considering our future, there are a few \Nthings I'd like to buy for you, Sensei.
+Dialogue: 0,0:17:39.35,0:17:41.02,Default,SHOPKEEPER A,0000,0000,0000,,Thank you!
+Dialogue: 0,0:17:40.37,0:17:42.24,Menu-7-BOX,SIGN,0000,0000,0000,,{\bord0\p1)\pos(466,163)}m 0 0 l 105 0 105 35 0 35
+Dialogue: 0,0:17:40.37,0:17:42.24,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(472,165)}Sensei equipped\NSilver Armor
+Dialogue: 0,0:17:41.02,0:17:42.55,Default,TAMA,0000,0000,0000,,Wait, wait, wait!
+Dialogue: 0,0:17:42.55,0:17:43.95,Default,TAMA,0000,0000,0000,,That's for heavily armed fighters!
+Dialogue: 0,0:17:43.95,0:17:47.27,Default,ANNETTE,0000,0000,0000,,Yes, it even deflects novice-level spells.
+Dialogue: 0,0:17:47.27,0:17:50.74,Default,ANNETTE,0000,0000,0000,,There's no telling when we'll \Nbe attacked, or by whom.
+Dialogue: 0,0:17:51.06,0:17:54.52,Default,ANNETTE,0000,0000,0000,,I don't want to see Sensei suffer anymore.
+Dialogue: 0,0:17:54.52,0:17:56.50,Default,TAMA,0000,0000,0000,,He looks like he's suffering right now.
+Dialogue: 0,0:17:57.16,0:18:00.58,Default,SENSEI,0000,0000,0000,,This oppressive feeling... isn't bad.
+Dialogue: 0,0:18:00.58,0:18:01.84,Default,TAMA,0000,0000,0000,,You {\i1}like{\i0} it?
+Dialogue: 0,0:18:02.13,0:18:04.73,Default,ANNETTE,0000,0000,0000,,We're going shopping.
+Dialogue: 0,0:18:04.73,0:18:07.00,Default,ANNETTE,0000,0000,0000,,Don't go anywhere without us, okay?
+Dialogue: 0,0:18:07.00,0:18:08.05,Default,TAMA,0000,0000,0000,,Yeah, I wouldn't count on that.
+Dialogue: 0,0:18:13.78,0:18:15.32,Default,CHILD,0000,0000,0000,,What's this thing?
+Dialogue: 0,0:18:15.32,0:18:16.53,Default,CHILD,0000,0000,0000,,It's so big.
+Dialogue: 0,0:18:16.53,0:18:17.74,Default,YSHA,0000,0000,0000,,Is something the matter?
+Dialogue: 0,0:18:17.74,0:18:18.89,Default,CHILD,0000,0000,0000,,What is it?
+Dialogue: 0,0:18:18.89,0:18:19.61,Default,CHILD,0000,0000,0000,,What're you doing?
+Dialogue: 0,0:18:19.61,0:18:20.21,Default,SENSEI,0000,0000,0000,,Hello.
+Dialogue: 0,0:18:21.98,0:18:25.37,Default,SENSEI,0000,0000,0000,,You're Ysha-kun, correct?
+Dialogue: 0,0:18:25.37,0:18:27.75,Default,YSHA,0000,0000,0000,,What are you doing, Other Worlder?
+Dialogue: 0,0:18:28.89,0:18:32.29,Default,SENSEI,0000,0000,0000,,I was just seeking new excitement.
+Dialogue: 0,0:18:32.29,0:18:34.04,Default,YSHA,0000,0000,0000,,I-I see.
+Dialogue: 0,0:18:34.97,0:18:38.97,Default,YSHA,0000,0000,0000,,No matter. I wanted to \Nspeak with you anyway.
+Dialogue: 0,0:18:38.97,0:18:43.44,Default,YSHA,0000,0000,0000,,Listen to me, Other Worlder. From now on, \NAnnette will be staying with me.
+Dialogue: 0,0:18:44.91,0:18:47.90,Default,YSHA,0000,0000,0000,,She's always been a very pure girl.
+Dialogue: 0,0:18:47.90,0:18:51.65,Default,YSHA,0000,0000,0000,,It makes her trust people too easily.
+Dialogue: 0,0:18:51.65,0:18:56.33,Default,YSHA,0000,0000,0000,,But being with an Other Worlder \Nwill definitely make her unhappy.
+Dialogue: 0,0:18:56.69,0:19:00.23,Default,YSHA,0000,0000,0000,,As her friend, I must step in.
+Dialogue: 0,0:19:00.73,0:19:04.95,Default,YSHA,0000,0000,0000,,So please, dissolve your party with Annette!
+Dialogue: 0,0:19:04.96,0:19:06.96,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(178,237)}Remove Annette \Nfrom party?\N\NYes\N\NNo
+Dialogue: 0,0:19:06.96,0:19:10.21,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(178,237)}Remove Annette \Nfrom party?\N\NNo\N\NGrin
+Dialogue: 0,0:19:08.88,0:19:10.21,Default,YSHA,0000,0000,0000,,Say something!
+Dialogue: 0,0:19:10.90,0:19:16.57,Default,SENSEI,0000,0000,0000,,It's for Annette-kun to decide if \Nshe wants to come with me or not.
+Dialogue: 0,0:19:16.57,0:19:19.66,Default,SENSEI,0000,0000,0000,,You have no say in the matter.
+Dialogue: 0,0:19:19.66,0:19:21.06,Default,YSHA,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:19:21.57,0:19:25.78,Default,SENSEI,0000,0000,0000,,She's not a bird in a cage.
+Dialogue: 0,0:19:28.17,0:19:32.98,Default,SENSEI,0000,0000,0000,,And how can you be so certain \NAnnette-kun will be unhappy?
+Dialogue: 0,0:19:32.98,0:19:35.61,Default,YSHA,0000,0000,0000,,Because you're an Other Worlder!
+Dialogue: 0,0:19:36.19,0:19:37.59,Default,YSHA,0000,0000,0000,,Let me be clear!
+Dialogue: 0,0:19:37.59,0:19:41.38,Default,YSHA,0000,0000,0000,,I don't trust you Other Worlders at all!
+Dialogue: 0,0:19:50.38,0:19:51.62,Default,TOWNSFOLK,0000,0000,0000,,What's going on?
+Dialogue: 0,0:19:51.92,0:19:53.33,Default,YSHA,0000,0000,0000,,That's...
+Dialogue: 0,0:19:53.33,0:19:55.76,Default,KOTARO,0000,0000,0000,,Behold, everyone.
+Dialogue: 0,0:19:55.76,0:20:00.30,Default,KOTARO,0000,0000,0000,,This man was created by the \Nheavens to stand above us.
+Dialogue: 0,0:20:00.59,0:20:03.14,Default,KOTARO,0000,0000,0000,,Lord Suzuki the Other Worlder!
+Dialogue: 0,0:20:03.39,0:20:05.86,Default,SUZUKI,0000,0000,0000,,People of Veil, listen to me.
+Dialogue: 0,0:20:05.86,0:20:07.98,Default,SUZUKI,0000,0000,0000,,I have something to tell you.
+Dialogue: 0,0:20:08.27,0:20:14.06,Default,SUZUKI,0000,0000,0000,,The other day, the Wrathful Dark Lord was \Ndefeated by a group of Other Worlders!
+Dialogue: 0,0:20:14.06,0:20:14.85,Default,TOWNSFOLK A,0000,0000,0000,,What?
+Dialogue: 0,0:20:14.85,0:20:16.38,Default,TOWNSFOLK B,0000,0000,0000,,The Dark Lord is dead?
+Dialogue: 0,0:20:16.38,0:20:20.91,Default,SUZUKI,0000,0000,0000,,Rejoice! Peace has come to your world!
+Dialogue: 0,0:20:21.80,0:20:23.26,Default,TOWNSFOLK C,0000,0000,0000,,Is that true?
+Dialogue: 0,0:20:23.26,0:20:25.36,Default,TOWNSFOLK D,0000,0000,0000,,They finally did it!
+Dialogue: 0,0:20:26.86,0:20:29.83,Default,TOWNSFOLK F,0000,0000,0000,,Praise Other Worlders!
+Dialogue: 0,0:20:33.85,0:20:37.01,Default,SUZUKI,0000,0000,0000,,Now, let's get to the point.
+Dialogue: 0,0:20:37.26,0:20:40.78,Default,SUZUKI,0000,0000,0000,,Who granted you your peace?
+Dialogue: 0,0:20:40.78,0:20:47.01,Default,SUZUKI,0000,0000,0000,,None other than the Other Worlders \Nwho risked their lives fighting!
+Dialogue: 0,0:20:47.42,0:20:53.85,Default,SUZUKI,0000,0000,0000,,Thus begins a new age ruled \Nby us Other Worlders!
+Dialogue: 0,0:20:55.81,0:21:00.02,Default,SUZUKI,0000,0000,0000,,It shall be known as the Great Hero Age!
+Dialogue: 0,0:21:00.02,0:21:06.00,Default,KOTARO,0000,0000,0000,,And the town of Veil will \Nbe ruled by Suzuki-san.
+Dialogue: 0,0:21:06.00,0:21:07.75,Default,TOWNSFOLK H,0000,0000,0000,,B-But...
+Dialogue: 0,0:21:07.75,0:21:09.38,Default,TOWNSFOLK I,0000,0000,0000,,What's going on?
+Dialogue: 0,0:21:09.38,0:21:12.92,Default,KOTARO,0000,0000,0000,,If you understand, then kneel, fools.
+Dialogue: 0,0:21:12.92,0:21:16.85,Default,TAMA,0000,0000,0000,,The Great Hero Age? \NWho does he think he is?
+Dialogue: 0,0:21:17.66,0:21:19.68,Default,KOTARO,0000,0000,0000,,Suzuki-san, that's her!
+Dialogue: 0,0:21:19.96,0:21:22.18,Default,KOTARO,0000,0000,0000,,That's the elf who committed \Nviolence against me!
+Dialogue: 0,0:21:22.18,0:21:25.48,Default,KOTARO,0000,0000,0000,,That's her!
+Dialogue: 0,0:21:25.48,0:21:28.17,Default,SUZUKI,0000,0000,0000,,You committed violence \Nagainst an Other Worlder?
+Dialogue: 0,0:21:28.17,0:21:30.02,Default,ANNETTE,0000,0000,0000,,Th-This is a misunderstanding.
+Dialogue: 0,0:21:30.02,0:21:31.80,Default,ANNETTE,0000,0000,0000,,We didn't commit any violence.
+Dialogue: 0,0:21:31.80,0:21:36.28,Default,SUZUKI,0000,0000,0000,,How dare you commit violence against \Na hero who saved Zauberberg?
+Dialogue: 0,0:21:36.80,0:21:38.47,Default,SUZUKI,0000,0000,0000,,Such a bad girl.
+Dialogue: 0,0:21:44.53,0:21:46.44,Default,SUZUKI,0000,0000,0000,,Be a good girl.
+Dialogue: 0,0:23:32.10,0:23:33.90,Default,SENSEI,0000,0000,0000,,I finally...
+Dialogue: 0,0:23:34.85,0:23:38.50,Default,SENSEI,0000,0000,0000,,felt like I could write my masterpiece.
+
+ 
